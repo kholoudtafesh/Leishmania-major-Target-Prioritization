@@ -33,7 +33,7 @@ The complete ZIP archive contains 214 files arranged in four main directories:
 | `03_Docking_Outputs/` | Docking poses and logs, selected protein–ligand complexes, PLIP reports, SwissADME outputs, and supporting figures/PDFs |
 | `04_Supplementary_Tables/` | Software versions, ligand-screening results, readiness manifest, score bands, rank-stability results, human BLASTP output, score specifications, and ligand-filtration cascade |
 
-See [the archive contents](docs/ARCHIVE_CONTENTS.md) and [the archive audit notes](docs/ARCHIVE_AUDIT.md) before reusing individual outputs. The complete files remain available from the Zenodo ZIP linked above.
+This GitHub repository currently mirrors selected workflow documentation, two original R scripts, and selected data/result tables under `data/`, `scripts/`, and `docs/`. It does not contain every binary structure, docking pose, image, PDF, notebook, or full raw dataset from the archive. See [the archive contents](docs/ARCHIVE_CONTENTS.md) and [the archive audit notes](docs/ARCHIVE_AUDIT.md) before reusing individual outputs. The complete files remain available from the Zenodo ZIP linked above.
 
 ## Reproducibility and interpretation notes
 
