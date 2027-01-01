@@ -9,6 +9,7 @@ Included tables:
 - `LmjF_protein_pathway_network.csv` — protein-to-pathway network export (40 rows).
 - `Docking_Ranked_Results.csv` — ranked docking results for 77 ligands.
 - `Supplementary_Table_S5_Rank_Stability.csv` — reweighting/rank-stability results.
+- `Supplementary_Table_S7_Score_Specifications.csv` — archived score-component rules and score distribution.
 - `Supplementary_Table_S8_Ligand_Filtration_Cascade.csv` — compound-filtering funnel and execution order.
 
 The source archive should be consulted for the remaining tables and all associated structural, ligand, docking, and post-docking files.
