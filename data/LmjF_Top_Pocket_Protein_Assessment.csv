@@ -1,0 +1,23 @@
+"LmjF_ID","UniProt_ID","Protein_Name","Pocket","Score","Druggability","Drug_Class","Volume","Polarity_Score","Protein_Flexibility","Solvent_Accessible_Surface_Area_SASA","Mean_pLDDT"
+"LmjF.03.0080","E9ACF5","Glycerol-3-phosphate",61,-0.364,0.986,"Highly druggable",1453.161,6,0.906,405.728,80.84
+"LmjF.28.2510","Q4Q812","Putative",19,-0.011,0.978,"Highly druggable",1316.189,14,0.918,392.833,93.29
+"LmjF.36.6310","Q4Q0C9","Putative",1,0.213,0.934,"Highly druggable",942.909,16,0.955,253.857,89.85
+"LmjF.36.5900","Q4Q0H0","Putative",27,-0.566,0.931,"Highly druggable",2007.571,22,0.92,635.272,91.04
+"LmjF.20.0430","Q4QCZ7","Glycerol-3-phosphate",50,-0.072,0.924,"Highly druggable",742.04,7,0.318,229.688,69.55
+"LmjF.32.2240","Q4Q551","Putative",77,-0.357,0.917,"Highly druggable",1711.3,10,0.602,480.326,39.67
+"LmjF.35.3020","E9AFC6","1-alkyl-2-acetylglycerophosphocholine",3,0.14,0.907,"Highly druggable",449.841,8,0.96,143.54,91.9
+"LmjF.17.1160","Q4QE75","UTP-monosaccharide-1-phosphate",44,-0.23,0.9,"Highly druggable",1115.335,14,0.883,367.906,92.14
+"LmjF.35.1160","E9AET9","dolichyl-diphosphooligosaccharide--protein",70,-0.243,0.892,"Druggable",829.191,4,0.848,263.806,79.12
+"LmjF.33.1680","Q4Q419","Thiamine",17,0.004,0.883,"Druggable",860.862,11,0.768,248.6,75.31
+"LmjF.26.1610","Q4Q933","Proline",17,-0.038,0.874,"Druggable",617.178,3,0.765,163.408,85.64
+"LmjF.15.1460","Q4QF34","phosphomevalonate",1,0.563,0.872,"Druggable",359.185,7,0.951,82.312,92.69
+"LmjF.24.0340","Q4QAU7","Putative",20,-0.035,0.851,"Druggable",572.358,5,0.718,168.864,77.41
+"LmjF.19.1350","Q4QD76","Phosphatidic",2,0.062,0.848,"Druggable",444.973,1,0.945,124.544,69.45
+"LmjF.12.0160","Q4QGS7","Mannosyltransferase",16,-0.023,0.842,"Druggable",1551.716,21,0.819,452.415,72.04
+"LmjF.24.2010","Q4QAC9","phosphatidylinositol",84,-0.796,0.835,"Druggable",1315.119,5,0.207,444.023,65.81
+"LmjF.30.0890","Q4Q7L4","Adenosine",17,-0.168,0.81,"Druggable",530.697,3,0.726,193.432,87.74
+"LmjF.11.1000","Q4QGX9","Pyruvate",1,0.206,0.777,"Druggable",1078.329,20,0.645,313.958,88.46
+"LmjF.28.1360","Q4Q8D0","Haloacid",1,0.187,0.762,"Druggable",875.812,16,0.852,230.718,93.86
+"LmjF.29.1960","E9AE57","Fumarate",16,0.078,0.761,"Druggable",568.933,7,0.579,190.711,95.74
+"LmjF.28.2100","Q4Q855","Putative",11,0.108,0.746,"Druggable",494.209,3,0.764,160.342,89.38
+"LmjF.12.1130","Q4QGH6","Putative",11,0.072,0.701,"Druggable",1059.606,8,0.955,270.669,94.22
