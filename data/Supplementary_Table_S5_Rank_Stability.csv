@@ -1,0 +1,6 @@
+"Weighting_Scenario","Description","Spearman_Correlation","Top_10_Retention","Top_20_Retention","Top_40_Retention"
+"S1_Equal_Weights","Exp:1, Cons:1, Path:1, Essen:1, Annot:1",1,"100%","100%","100%"
+"S2_Expression_Heavy","Exp:2, Cons:1, Path:1, Essen:1, Annot:1",0.9618,"50%","45%","90%"
+"S3_Conservation_Focus","Exp:1, Cons:2, Path:1, Essen:1, Annot:1",0.985,"100%","100%","100%"
+"S4_Essentiality_Focus","Exp:1, Cons:1, Path:1, Essen:2, Annot:1",0.9826,"100%","100%","95%"
+"S5_Annotation_Heavy","Exp:1, Cons:1, Path:1, Essen:1, Annot:2",0.9814,"60%","80%","70%"
