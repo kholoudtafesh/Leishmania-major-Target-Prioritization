@@ -65,7 +65,7 @@ The expression-heavy scenario is below 0.979. This conflicts with the Zenodo des
 - Median score: −7.18 kcal/mol.
 - Next ranked compounds include `drug_516` (−9.789) and `drug_210` (−9.271 kcal/mol).
 
-The docking notebook and Supplementary Table S1 identify AutoDock Vina v1.2.5. The post-docking README also reports a 74.40-minute run duration. The `Time_min` values in the ranked-results CSV sum to 4,443.51 minutes, so that field should not be described as total wall-clock runtime without clarifying whether it records per-ligand elapsed time.
+The docking notebook and Supplementary Table S1 identify AutoDock Vina v1.2.5. The full docking loop uses exhaustiveness 8 and CPU 4; the earlier single-ligand test cell uses exhaustiveness 4. The post-docking README reports a 74.40-minute run duration. Although the ranked-results column is named `Time_min`, the notebook stores raw `elapsed` seconds in that field. Its values sum to 4,443.51 seconds (74.06 minutes), close to the documented 74.40-minute duration. The column name therefore does not match the stored unit.
 
 ### Ligand-filtration order
 
@@ -92,6 +92,8 @@ The preparation note itself describes the pharmacophore screen as a coarse funct
 - `04_Supplementary_Tables/Supplementary_Table_S1_Software_Versions.csv` records TriTrypDB Release 64. Use that archived version record when describing this package unless a separate source establishes a different release for a specific analysis.
 
 ## Files not included in the ZIP
+
+The Phase 3 workflow note describes 22 structures, while `LmjF_Structure_Quality_Assessment_table.csv` contains 38 rows and `LmjF_Top_Pocket_Protein_Assessment.csv` contains 22 rows. These tables describe different output sets and should not be conflated.
 
 The ZIP does not include a separate full 52-row candidate CSV or a separate 40-row target CSV. It also does not include the original raw proteome FASTA, the original transcriptomic input files, or the original AlphaFold PDB/JSON structure files for all assessed proteins. Some derived structural and docking files are present, including selected protein–ligand complexes and docking poses.
 
