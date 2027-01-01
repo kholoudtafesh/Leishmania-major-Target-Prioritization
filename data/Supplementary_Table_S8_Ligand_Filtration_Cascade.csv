@@ -1,0 +1,10 @@
+Step_Number,Step_Name,Input_Count,Output_Count,Removed_Count,Removal_Percentage,Tools_Used,Description_And_Criteria
+00,Raw Ligands Inventory,1514,1514,0,0.0,"zipfile, RDKit","Unzipping and verifying 1,514 raw FDA-approved drug SDF files."
+01,Molecular Standardization,1514,1514,0,0.0,rdkit.Chem.MolStandardize,"Salt/counterion removal, neutralization of charges, tautomer canonicalization, and valence/structure fixes."
+02,Duplicate Removal,1514,1236,278,18.36,rdkit.Chem.inchi.MolToInchiKey,Identification and removal of duplicate molecules using canonical InChIKeys.
+03,Drug-Likeness Assessment,1236,1045,191,15.45,"rdkit.Chem.Descriptors, Lipinski, Veber","Filtering based on Lipinski Rule of 5 and Veber rules. Rejected if violating > 1 rule (MW, LogP, HBD, HBA, Rotatable Bonds, TPSA)."
+04,PAINS Filtering,1045,990,55,5.26,"rdkit.Chem.FilterCatalog (PAINS A/B/C)","Hard removal of Pan-Assay Interference Compounds (PAINS) substructure patterns to prevent false positives."
+05,Brenk & Structural Alert Filtering,990,582,408,41.21,"rdkit.Chem.FilterCatalog (BRENK)","Hard removal of compounds containing unstable, reactive, or chemically undesirable substructure alerts."
+07,Pharmacophore Screening,582,166,416,71.48,"rdkit.Chem.AllChem, SMARTS matching","Selection based on active site requirements: presence of hydrolyzable/electrophilic groups (Ser266 compatibility), aromatic rings (Trp/Tyr channel), and size < 25 Å. (Executed before Step 6)."
+06,ADMET-AI Toxicity Screening,166,77,89,53.61,"admet_ai (ADMET-AI ML Model)","Hard rejection based on hERG cardiotoxicity (>0.5 prob), AMES mutagenicity, and ClinTox clinical toxicity endpoints."
+08,Target Compatibility Assessment,77,77,0,0.0,"rdkit.Chem.AllChem, scipy.spatial.ConvexHull","Geometric compatibility check against catalytic pocket dimensions (bounding box & convex hull volume). All 77 candidates passed."
