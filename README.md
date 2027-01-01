@@ -35,6 +35,17 @@ The complete ZIP archive contains 214 files arranged in four main directories:
 
 This GitHub repository currently mirrors selected workflow documentation, two original R scripts, and selected data/result tables under `data/`, `scripts/`, and `docs/`. It does not contain every binary structure, docking pose, image, PDF, notebook, or full raw dataset from the archive. See [the archive contents](docs/ARCHIVE_CONTENTS.md) and [the archive audit notes](docs/ARCHIVE_AUDIT.md) before reusing individual outputs. The complete files remain available from the Zenodo ZIP linked above.
 
+## Programming Languages and Computational Tools
+
+The project employs a multi-language computational workflow integrating:
+
+- **R** – Proteome data preprocessing, statistical analysis, and data management.
+- **Python** – Computational data analysis and workflow execution, including Google Colab-based processing.
+- **Bash (Shell scripting)** – Command-line automation and execution of computational workflows in Linux/WSL environments.
+- **AutoDock Vina** – Molecular docking and ligand-scoring software.
+
+**Computational environments:** RStudio, Google Colab, and Linux/WSL.
+
 ## Reproducibility and interpretation notes
 
 Several details in the archived files require attention when reproducing or interpreting the workflow:
